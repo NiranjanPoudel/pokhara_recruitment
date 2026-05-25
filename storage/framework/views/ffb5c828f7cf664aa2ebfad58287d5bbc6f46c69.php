@@ -1,0 +1,117 @@
+<?php $__env->startSection('title', 'Nepal Foreign Trade Association'); ?>
+<?php $__env->startSection('content'); ?>
+
+			<div class="city_health_department">
+				<div class="container">
+					<div class="city_health2_fig">
+						<figure class="box">
+							<div class="box-layer layer-1"></div>
+							<div class="box-layer layer-2"></div>
+							<div class="box-layer layer-3"></div>
+							<img src="extra-images/health01.jpg" alt="">
+						</figure>	
+					</div>
+					<div class="row">
+							<div class="col-md-9">
+							<div class="city_health2_row">
+								<!--CITY HEALTH TEXT START-->
+								<div class="city_health2_text text2">
+									<!--SECTION HEADING START-->
+									<div class="section_heading margin30">
+										<h3>Executive Committee</h3>
+									</div>
+									<!--SECTION HEADING END-->
+									<div class="row">
+										<?php $__currentLoopData = $executive_members; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $executive_member): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
+											<div class="col-md-4 col-sm-4">
+												<div class="city_senior_team margin0">
+													<figure class="box" >
+														<div class="box-layer layer-1"></div>
+														<div class="box-layer layer-2"></div>
+														<div class="box-layer layer-3"></div>
+														<img src="<?php echo e(asset('image/executive/'.$executive_member->image)); ?>" alt="" >
+													</figure>
+													<div class="city_senior_team_text">
+														<span><?php echo e($executive_member->position); ?></span>
+														<h5><?php echo e($executive_member->name); ?></h5>
+														<a href="mailto:<?php echo e($executive_member->email); ?>"><?php echo e($executive_member->email); ?></a>
+														<a href="tel:<?php echo e($executive_member->contact); ?>"><?php echo e($executive_member->contact); ?></a>
+													</div>
+												</div>
+											</div>	
+										<?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
+									</div>	
+								</div>
+								<!--CITY HEALTH TEXT END-->
+							</div>
+						</div>
+						<div class="col-md-3">
+							<div class="sidebar_widget">
+														
+								<!-- SIDE CONTACT INFO START-->
+								<div class="side_contact_info">
+									<h4 class="sidebar_title">Latest News</h4>
+									<ul class="side_news_list">
+										<li>
+											<div class="side_news_text">
+												<span>May 31, 2018</span>
+												<p>Ways Men Don’t Realize They Subtly Shaming Women</p>
+											</div>
+										</li>
+										<li>
+											<div class="side_news_text">
+												<span>May 31, 2018</span>
+												<p>Ways Men Don’t Realize They Subtly Shaming Women</p>
+											</div>
+										</li>
+										<li>
+											<div class="side_news_text">
+												<span>May 31, 2018</span>
+												<p>Ways Men Don’t Realize They Subtly Shaming Women</p>
+											</div>
+										</li>
+									</ul>
+								</div>
+								<!-- SIDE CONTACT INFO END-->
+
+								<!-- SIDE CONTACT INFO START-->
+								<div class="side_notice_list">
+									<h4 class="sidebar_title">Public Notice</h4>
+									<ul class="side_notice_row">
+										<li>
+											<div class="side_notice_detail">
+												<a href="#"><i class="fa icon-pdf"></i></a>
+												<div class="side_notice_text">
+													<h6><a href="#">Download PDF</a></h6>
+													<span>SIze 3 MB</span>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="side_notice_detail">
+												<a href="#"><i class="fa icon-pdf"></i></a>
+												<div class="side_notice_text">
+													<h6><a href="#">Download PDF</a></h6>
+													<span>SIze 3 MB</span>
+												</div>
+											</div>
+										</li>
+										<li>
+											<div class="side_notice_detail">
+												<a href="#"><i class="fa icon-pdf"></i></a>
+												<div class="side_notice_text">
+													<h6><a href="#">Download PDF</a></h6>
+													<span>SIze 3 MB</span>
+												</div>
+											</div>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+				
+					</div>	
+				</div>	
+			</div>
+<?php $__env->stopSection(); ?>
+<?php echo $__env->make('frontend.layouts.app', \Illuminate\Support\Arr::except(get_defined_vars(), array('__data', '__path')))->render(); ?>

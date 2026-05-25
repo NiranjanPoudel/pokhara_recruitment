@@ -1,0 +1,80 @@
+@extends('admin.layouts.app')
+
+@section('content')
+
+<div class="row">
+        <div class="col-lg-12 col-md-12 col-xs-12">
+            <section class="panel">
+                <header class="panel-heading">
+                    <h3>Edit {{ $_panel }}</h3>
+                </header>
+                    <div class="panel-body">
+                        <div class="btn-group">
+                        <a href="{{ route($_base_route) }}" class="btn btn-info btn-md"><i class="fa fa-arrow-left"> Back</i></a>
+                    </div>
+                <br>
+                <br>
+                <div class=" form">
+                    <form class="form-horizontal" method="POST" action="{{route($_base_route.'.update',$slider->id)}}" enctype="multipart/form-data">
+                        @csrf
+                        <div class="col-md-8">
+                            <div class="form-group ">
+                                <label for="title" class="">Title</label>
+                                <input class=" form-control" type="text" id="title" name="title" value="{{ $slider->title }}">
+                                @if ($errors->has('title'))
+                                    <span class="help-block" style="color:red">
+                                        * <strong>{{ $errors->first('title') }}</strong>
+                                    </span>
+                                @endif
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="form-group ">
+                                <label for="image" class="">Slider Image</label>
+                                <input class=" form-control" type="file" id="image" name="image" accept="image/png, image/gif, image/jpeg" onchange="previewImage(this)" value="{{ $slider->image }}">
+                                <img id="previewImg" src="{{ asset('image/slider/'.$slider->image) }}" alt="" style="max-width: 130px; margin-top: 20px;">
+                                @if ($errors->has('image'))
+                                    <span class="help-block" style="color:red">
+                                        * <strong>{{ $errors->first('image') }}</strong>
+                                    </span>
+                                @endif
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group ">
+                                <label for="status" class="control-label col-lg-2">Status</label>
+                                <div class="col-lg-10 col-sm-10">
+                                    <input type="checkbox"{{ $slider->status == "1" ? 'checked' : '' }} style="width: 20px" class="checkbox form-control" id="status" name="status">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="col-lg-10 ml-4">
+                                <input class="btn btn-danger" type="submit" value="Update">
+                                <a href="{{ route($_base_route) }}" class="btn btn-default" type="button">Cancel</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+        </section>
+    </div>
+</div>
+
+    <!-- ck-editor -->
+    <script src="https://cdn.ckeditor.com/4.17.1/full/ckeditor.js"></script>
+    <script>
+        CKEDITOR.replace( 'article-ckeditor' );
+    </script>
+    <script>
+        function previewImage(input) {
+            var file = $("input[type=file]").get(0).files[0];
+            if(file) {
+                var reader = new FileReader();
+                reader.onload = function() {
+                    $('#previewImg').attr("src", reader.result);
+                }
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+@endsection

@@ -1,0 +1,374 @@
+/* ================================= */
+/* ---------- COUSTOM COLOR -------- */
+/* ================================= */
+.color_yellow{color:#b8323d}
+.btn-light {
+  background: #b8323d;
+}
+.form_button {
+  background: #b8323d;
+  transition: color 1000ms ease 0s, background-color 1500ms ease 0s;
+}
+.media__body:after,
+.media__body:before {
+  border: 1px solid #b8323d;
+}
+.topbar .booking {
+  background: #b8323d;
+}
+.navbar-default .navbar-toggle {
+	background: #b8323d;
+}
+.navbar-default .navbar-toggle:focus, .navbar-default .navbar-toggle:hover {
+	background-color: #b8323d;
+}
+.tp-tab:hover, .tp-tab.selected, .tp-thumb:hover, .tp-thumb.selected {
+  background: #b8323d !important;
+}
+.tp-tab:hover .tp-tab-title > span, .tp-tab.selected .tp-tab-title > span {
+  color: #b8323d;
+}
+.scrollup {
+  background: #b8323d;
+}
+.scrollup:hover {
+    border: 1px solid #b8323d;
+}
+.modal-center h2 {
+    color: #b8323d;
+}
+.login-modal-btn {
+    background: #b8323d;
+ }
+ .modal-heading {s
+    border-left: 5px solid #b8323d;
+}
+.modal-title {
+    color: #b8323d;
+}
+#btn-close-modal {
+    border: 1px solid #b8323d;
+    color: #b8323d;
+}
+#login .profile-login ul .active > a {
+	background:#b8323d;
+}
+#login .profile-login .btn-slide {
+  background:#b8323d;
+  transition: color 1000ms ease 0s, background-color 1500ms ease 0s;
+}
+#login .profile-login .lost-pass:hover{
+  color:#b8323d;
+}
+.overlay-inner > h4 {
+  color: #b8323d;
+}
+#header_six {
+  background: #b8323d;
+}
+#popup_login .close {
+  background-color: #b8323d;
+}
+.form-material .form-control {
+    border-bottom: 1px solid #b8323d;
+}
+.form-material label {
+    color: #b8323d;
+}
+.accordion .title a:hover,
+.accordion .title a[aria-expanded="true"] {
+    background: #b8323d;
+}
+.cont_office .btn.btn-default.dropdown-toggle {
+  background: #b8323d;
+}
+#header_top .cont_office .dropdown-menu > li > a:focus, 
+#header_top .cont_office .dropdown-menu > li > a:hover {
+  background-color: #b8323d;
+}
+.get-tuch.text-left a:hover
+ {
+  color: #b8323d;
+}
+.get-tuch.text-left .fa
+ {
+  color: #b8323d;
+}
+#header_4 nav.navbar.bootsnav .share ul > li > a:hover{
+	background:#b8323d;
+}
+#header_six .navbar-default .navbar-nav > .active > a, 
+#header_six .navbar-default .navbar-nav > .active > a:focus, 
+#header_six .navbar-default .navbar-nav > .active > a:hover {
+  background-color: #b8323d;
+}
+#header_8 .logo {
+	background: #b8323d;
+}
+#header_8 .logo:after{
+	background:#b8323d url(../images/logo-bg.png) no-repeat;
+}
+#header_8 .logo:before {
+	background: #b8323d;
+}
+#header_8 .quotes a {
+	background: #b8323d;
+}
+#header_8 .top-info-con h6{
+    color: #b8323d;
+}
+#header_9 .top_icon .fa {
+  color: #b8323d;
+}
+#header_one .navbar-default .navbar-nav > li a:hover {
+	background-color: #b8323d;
+}
+#header_one .navbar-default .navbar-nav > .active > a, #header_one .navbar-default .navbar-nav > .active > a:focus, #header_one .navbar-default .navbar-nav > .active > a:hover {
+	background-color: #b8323d;
+}
+nav.navbar.bootsnav ul.nav li.megamenu-fw > a:hover, nav.navbar.bootsnav ul.nav li.megamenu-fw > a:focus, nav.navbar.bootsnav ul.nav li.active > a:hover, nav.navbar.bootsnav ul.nav li.active > a:focus, nav.navbar.bootsnav ul.nav li.active > a {
+  background-color: #b8323d;
+}
+.navbar-default .navbar-nav > li > a:focus, .navbar-default .navbar-nav > li > a:hover {
+  background-color: #b8323d;
+}
+#header_4 nav.navbar.bootsnav .navbar-toggle {
+  background: #b8323d !important;
+}
+.pushmenu{ 
+  border-top:5px solid #b8323d;
+}
+.pushmenu .push_nav > li > a:hover, .pushmenu  .push_nav > li > a:focus, 
+.pushmenu .push_nav > li.active > a{
+	color:#b8323d;
+}
+#header_7 .social-icons li {
+  border: 1px solid #b8323d;
+}
+#header_9 .navbar-default .navbar-nav > .active > a, 
+#header_9 .navbar-default .navbar-nav > .active > a:focus, 
+#header_9 .navbar-default .navbar-nav > .active > a:hover {
+  background:#b8323d;
+}
+.banner-button-1 {
+  background: #b8323d;
+}
+.banner-button-1:hover {
+  color: #b8323d;
+}
+.banner-button-2:hover {
+  background: #b8323d;
+  color: #fff;
+}
+#main-slider .carousel .style {
+  color: #b8323d;
+  border:1px solid #b8323d;
+}
+#main-slider .carousel .style > span {
+  background: #b8323d;
+}
+#main-slider .carousel .style > span > span {
+  border-color: transparent transparent transparent #b8323d;
+}
+#main-slider .carousel .btn-slide:hover{
+  border-left:4px solid #b8323d;
+}
+#main-slider .carousel .active.btn-slide.animation.animated-item-1 {
+  background: #b8323d ;
+  border-left:4px solid #b8323d;
+}
+#main-slider .prev:hover,
+#main-slider .next:hover {
+  background-color: #b8323d;
+}
+#main-slider .carousel-indicators .active{
+  background-color: #b8323d ;
+   border: 1px solid #b8323d ;
+}
+
+#main-slider .carousel-indicators .active:after {
+  background: #b8323d ;
+  border: 1px solid #b8323d ;
+}
+#home_2 h4 {
+  color: #b8323d;
+}
+.btn:hover {
+    color: #b8323d;
+}
+.pur_button-white > a {
+  background: #b8323d;
+}
+.pur_button-white > a:hover{
+  color: #b8323d;
+}
+#about .btn-slide_about {
+	background:#b8323d;
+}
+#about .btn-slide_about:hover {
+	background: #b8323d;
+}
+.page-block h3 {
+  color: #b8323d;
+}
+.icon-box .icon.icon-dark {
+	background-color: #b8323d;
+}
+.icon-box .icon.icon-border-effect::after {
+	box-shadow: 0 0 0 3px #b8323d;
+}
+.line1, .line2 {
+  background-color: #b8323d;
+}
+.servicesone i {
+	background:#b8323d;
+}
+.servicesone:hover i {
+  color: #b8323d;
+}
+.btn-slide {
+  background: #b8323d;
+}
+.owl-pagination .owl-page > span {
+  background: #b8323d;
+ }
+ #tabs-section .about-us-box .about-us-post:hover a{
+	background:#b8323d;
+}
+#tabs-section .about-us-box .about-us-post:hover h4{
+	color:#b8323d;
+}
+.service-item .fa {
+  border: 1px solid #b8323d;
+  color: #b8323d;
+}
+.service-item:hover .fa {
+  background:#b8323d;
+}
+.service-item:hover h3 {
+  color: #b8323d;
+}
+.features8:hover h3{
+	color:#b8323d;
+}
+.row.servc {
+  background: #b8323d;
+}
+.index1-services-box:hover{
+	background:#b8323d;
+	transition: all 0.5s ease 0s;
+}
+#services_index1 .owl-next:hover, #services_index1 .owl-prev:hover {
+  color: #b8323d;
+}
+#index7_services {
+  background: #b8323d;
+}
+#project_index .services:hover h3 {
+  color: #b8323d;
+}
+.services:hover span {
+  background: #b8323d;
+  border: 1px solid #b8323d;
+}
+.services:hover a {
+  border-bottom: 1px solid #b8323d;
+  color: #b8323d;
+}
+.services:hover h3 {
+  color: #b8323d;
+}
+#project_index .services:hover a {
+  border-bottom: 1px solid #b8323d;
+  color: #b8323d;
+}
+#purchase {
+  background: #b8323d;
+}
+.work-filter ul li a:hover, .work-filter ul li a.active {
+	background-color: #b8323d;
+	border: 1px dotted #b8323d;
+}
+.overlay {
+	color: #b8323d !important;
+}
+.overlay .line, .product-content .line {
+	background-color: #b8323d;
+}
+
+.cbp-l-filters-alignRight .cbp-filter-item.cbp-filter-item-active,
+.cbp-l-filters-alignRight .cbp-filter-item:hover, .cbp-l-filters-alignRight .cbp-filter-item:focus{
+	color:#b8323d;
+}
+.cbp-l-filters-alignRight .cbp-filter-item:before{
+  color:#b8323d;
+ }
+ .overlay .opens{
+	background:#b8323d;
+}
+.circle-user {
+    border: 3px solid #b8323d;
+    color: #b8323d;
+}
+.circle-user i {
+    background: #b8323d;
+}
+#index1-chose .chose_box i {
+  background: #b8323d;
+ }
+ #index1-chose .chose_box:hover {
+	background:#b8323d;
+}
+#index1-chose .chose_box:hover i{
+	color: #b8323d;
+}
+.gallery-section .slide-item{
+	border:1px solid #b8323d;		
+}
+.gallery-section .item-caption{
+	border-top:2px solid #b8323d;
+}
+.slide-item .item-caption h4 strong {
+  color: #b8323d;
+}
+.gallery-section .owl-next:hover, 
+.gallery-section .owl-prev:hover, 
+#our-agent-slider .owl-prev:hover, 
+#our-agent-slider .owl-next:hover{
+  background: #b8323d;
+}
+#our-agent .team_text {
+  border-top: 4px solid #b8323d;
+}
+.team_popup .progress-bar {
+  background-color: #b8323d;
+}
+#our-agent-slider .item:hover .team_text {
+  background: #b8323d;
+}
+ #index1-conatcat .index1_adress .fa {
+  color:#b8323d;
+}
+#index1-conatcat .index1_adress a:hover {
+  color:#b8323d;
+}#index1-conatcat .index1_adress a:hover {
+  color:#b8323d;
+}
+.footer_link > li > a:hover{
+  color: #b8323d;
+}
+.social-icons li {
+  background: #b8323d;
+}
+.social-icons li:hover a {
+  color: #b8323d;
+}
+.header_5 nav.navbar.bootsnav .navbar-toggle {
+  background: #b8323d !important;
+ }
+/* ================================= */
+/* -------- COUSTOM COLOR RGBA ----- */
+/* ================================= */
+.servicesone:hover i {
+  box-shadow: 0 0 0 5px rgba(255, 205, 35, 0.8) inset;
+}
